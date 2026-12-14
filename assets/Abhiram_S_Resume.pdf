@@ -1,0 +1,77 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 3865 >>
+stream
+BT /F2 22 Tf 0.08 0.1 0.12 rg 1 0 0 1 50 745 Tm (Abhiram. S) Tj ET
+BT /F2 10 Tf 0.25 0.28 0.32 rg 1 0 0 1 50 727 Tm (CYBER SECURITY ASPIRANT) Tj ET
+BT /F1 9.5 Tf 0.35 0.38 0.42 rg 1 0 0 1 50 712 Tm (Kollam, Kerala  |  9048808988  |  abhiram3130@gmail.com) Tj ET
+BT /F1 9.5 Tf 0.35 0.38 0.42 rg 1 0 0 1 50 699 Tm (https://www.linkedin.com/in/abhiram-s-2b5721316) Tj ET
+0.75 w 0.25 0.28 0.32 RG 50 689 m 562 689 l S
+BT /F2 10 Tf 0.06 0.45 0.32 rg 1 0 0 1 50 665 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.75 w 0.25 0.28 0.32 RG 50 659 m 562 659 l S
+BT /F1 10 Tf 0.15 0.17 0.2 rg 1 0 0 1 50 645 Tm (I'm Abhiram. S, B.E. Cybersecurity graduate with knowledge of networking, Linux,) Tj ET
+BT /F1 10 Tf 0.15 0.17 0.2 rg 1 0 0 1 50 631 Tm (vulnerability assessment, and security monitoring. Familiar with tools such as Kali Linux) Tj ET
+BT /F1 10 Tf 0.15 0.17 0.2 rg 1 0 0 1 50 617 Tm (and Burp Suite, with practical experience in identifying and testing web application) Tj ET
+BT /F1 10 Tf 0.15 0.17 0.2 rg 1 0 0 1 50 603 Tm (vulnerabilities in authorized environments. Eager to apply my skills, learn new security) Tj ET
+BT /F1 10 Tf 0.15 0.17 0.2 rg 1 0 0 1 50 589 Tm (techniques, and contribute to a cybersecurity team.) Tj ET
+BT /F2 10 Tf 0.06 0.45 0.32 rg 1 0 0 1 50 557 Tm (EDUCATION) Tj ET
+0.75 w 0.25 0.28 0.32 RG 50 551 m 562 551 l S
+BT /F2 11 Tf 0.1 0.12 0.15 rg 1 0 0 1 50 537 Tm (Bachelor of Engineering - Cybersecurity) Tj ET
+BT /F1 9.5 Tf 0.35 0.38 0.42 rg 1 0 0 1 465 537 Tm (Oct 2022 - May 2026) Tj ET
+BT /F1 10 Tf 0.25 0.28 0.32 rg 1 0 0 1 50 523 Tm (Anna University  |  CGPA: 7.92) Tj ET
+BT /F2 10 Tf 0.06 0.45 0.32 rg 1 0 0 1 50 495 Tm (SKILLS) Tj ET
+0.75 w 0.25 0.28 0.32 RG 50 489 m 562 489 l S
+BT /F2 10 Tf 0.1 0.12 0.15 rg 1 0 0 1 50 475 Tm (Technical Skills:) Tj ET
+BT /F1 9.5 Tf 0.18 0.2 0.24 rg 1 0 0 1 50 461 Tm (Networking Fundamentals, Linux Fundamentals, Kali Linux, Burp Suite, SQL Injection, OWASP) Tj ET
+BT /F1 9.5 Tf 0.18 0.2 0.24 rg 1 0 0 1 50 448 Tm (Top 10, Basic API Testing, Ethical Hacking, Vulnerability Assessment, Penetration Testing) Tj ET
+BT /F1 9.5 Tf 0.18 0.2 0.24 rg 1 0 0 1 50 435 Tm (Fundamentals) Tj ET
+BT /F2 10 Tf 0.1 0.12 0.15 rg 1 0 0 1 50 418 Tm (Soft Skills:) Tj ET
+BT /F1 9.5 Tf 0.18 0.2 0.24 rg 1 0 0 1 50 404 Tm (Communication, Critical Thinking, Critical Analysis, Teamwork) Tj ET
+BT /F2 10 Tf 0.06 0.45 0.32 rg 1 0 0 1 50 378 Tm (PROJECTS) Tj ET
+0.75 w 0.25 0.28 0.32 RG 50 372 m 562 372 l S
+BT /F2 10.5 Tf 0.1 0.12 0.15 rg 1 0 0 1 50 358 Tm (Automated Web Application Penetration Testing - Attack Analysis and Documentation) Tj ET
+BT /F2 9 Tf 0.35 0.38 0.42 rg 1 0 0 1 50 344 Tm (PYTHON  |  FLASK) Tj ET
+BT /F1 9.5 Tf 0.15 0.17 0.2 rg 1 0 0 1 55 329 Tm (- Developed a modular security testing framework for automated reconnaissance, scanning,) Tj ET
+BT /F1 9.5 Tf 0.15 0.17 0.2 rg 1 0 0 1 55 316 Tm (and vulnerability analysis of web applications.) Tj ET
+BT /F1 9.5 Tf 0.15 0.17 0.2 rg 1 0 0 1 55 303 Tm (- Implemented detection mechanisms for SQL Injection, Blind SQL Injection, Cross-Site) Tj ET
+BT /F1 9.5 Tf 0.15 0.17 0.2 rg 1 0 0 1 55 290 Tm (Scripting \(XSS\), authentication flaws, and security misconfigurations.) Tj ET
+BT /F2 10 Tf 0.06 0.45 0.32 rg 1 0 0 1 50 259 Tm (CERTIFICATIONS) Tj ET
+0.75 w 0.25 0.28 0.32 RG 50 253 m 562 253 l S
+BT /F2 10 Tf 0.12 0.14 0.18 rg 1 0 0 1 50 239 Tm (Introduction to MongoDB for Students - MongoDB) Tj ET
+BT /F1 9.5 Tf 0.35 0.38 0.42 rg 1 0 0 1 500 239 Tm (Nov 2024) Tj ET
+BT /F2 10 Tf 0.12 0.14 0.18 rg 1 0 0 1 50 223 Tm (Ethical Hacking Badge - Cisco) Tj ET
+BT /F1 9.5 Tf 0.35 0.38 0.42 rg 1 0 0 1 500 223 Tm (Jan 2024) Tj ET
+BT /F2 10 Tf 0.12 0.14 0.18 rg 1 0 0 1 50 207 Tm (Ethical Hacking Essentials - EC-Council) Tj ET
+BT /F1 9.5 Tf 0.35 0.38 0.42 rg 1 0 0 1 500 207 Tm (Nov 2024) Tj ET
+BT /F2 10 Tf 0.12 0.14 0.18 rg 1 0 0 1 50 191 Tm (Ethical Hacker - Cisco) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000004168 00000 n 
+0000004238 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4313
+%%EOF

@@ -1,0 +1,990 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abhiram S. | Cybersecurity Aspirant &amp; Web Application Security</title>
+    <meta
+      name="description"
+      content="Portfolio of Abhiram S., B.E. Cybersecurity graduate from Anna University specializing in ethical hacking, vulnerability assessment, penetration testing, and web application security."
+    />
+    <meta
+      name="keywords"
+      content="Abhiram S, Cybersecurity, Ethical Hacking, Web Application Security, Vulnerability Assessment, Penetration Testing, Kali Linux, Burp Suite, OWASP Top 10"
+    />
+    <meta name="author" content="Abhiram S." />
+    <meta property="og:title" content="Abhiram S. | Cybersecurity Aspirant" />
+    <meta
+      property="og:description"
+      content="B.E. Cybersecurity graduate focused on ethical hacking, vulnerability assessment, and web application security."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a href="#home" class="skip-link">Skip to content</a>
+
+    <!-- Fixed Navigation Bar -->
+    <header id="site-header" class="site-header">
+      <nav aria-label="Primary Navigation" class="container nav-inner">
+        <a href="#home" class="brand-link">
+          <span class="brand-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">Abhiram S.</span>
+            <span class="brand-sub">~/cybersecurity</span>
+          </span>
+        </a>
+
+        <!-- Desktop Links -->
+        <div class="nav-desktop">
+          <a href="#home" class="nav-link active" data-nav-link="home">Home</a>
+          <a href="#about" class="nav-link" data-nav-link="about">About</a>
+          <a href="#skills" class="nav-link" data-nav-link="skills">Skills</a>
+          <a href="#projects" class="nav-link" data-nav-link="projects">Projects</a>
+          <a href="#certifications" class="nav-link" data-nav-link="certifications">Certifications</a>
+          <a href="#contact" class="nav-link" data-nav-link="contact">Contact</a>
+          <a href="assets/Abhiram_S_Resume.pdf" download="Abhiram_S_Resume.pdf" class="nav-resume-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></svg>
+            <span>Resume</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          id="mobile-menu-toggle"
+          type="button"
+          class="mobile-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open menu"
+        >
+          <svg id="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+          <svg id="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </nav>
+
+      <!-- Mobile Drawer -->
+      <div id="mobile-drawer" class="mobile-drawer" hidden>
+        <div class="mobile-drawer-links">
+          <a href="#home" class="mobile-nav-link active" data-nav-link="home">Home</a>
+          <a href="#about" class="mobile-nav-link" data-nav-link="about">About</a>
+          <a href="#skills" class="mobile-nav-link" data-nav-link="skills">Skills</a>
+          <a href="#projects" class="mobile-nav-link" data-nav-link="projects">Projects</a>
+          <a href="#certifications" class="mobile-nav-link" data-nav-link="certifications">Certifications</a>
+          <a href="#contact" class="mobile-nav-link" data-nav-link="contact">Contact</a>
+          <a href="assets/Abhiram_S_Resume.pdf" download="Abhiram_S_Resume.pdf" class="mobile-resume-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></svg>
+            <span>Download Resume</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero-section cyber-grid-bg">
+        <canvas id="cyber-canvas" aria-hidden="true"></canvas>
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="hero-vignette" aria-hidden="true"></div>
+
+        <div class="container hero-grid">
+          <!-- Left Column -->
+          <div class="animate-fade-up">
+            <div class="status-pill">
+              <span class="pulse-dot-wrap" aria-hidden="true">
+                <span class="pulse-dot-ring"></span>
+                <span class="pulse-dot-core"></span>
+              </span>
+              <span>Bachelor of Engineering (B.E.) &middot; Anna University</span>
+            </div>
+
+            <h1 class="hero-title">Abhiram S.</h1>
+
+            <p class="hero-subtitle">
+              Cybersecurity Aspirant | Ethical Hacking | Web Application Security
+            </p>
+
+            <p class="hero-intro">
+              I'm a Cybersecurity graduate passionate about ethical hacking, vulnerability assessment, penetration testing, and securing web applications. I enjoy exploring security vulnerabilities, understanding attack techniques, and developing solutions to improve application security.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn-primary">
+                <span>Explore My Projects</span>
+                <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+
+              <a href="#contact" class="btn-secondary">
+                <svg class="text-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Contact Me</span>
+              </a>
+            </div>
+
+            <div class="hero-meta">
+              <span class="hero-meta-item">
+                <svg class="text-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                Kollam, Kerala, India
+              </span>
+              <a
+                href="https://www.linkedin.com/in/abhiram-s-2b5721316"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="hero-meta-link"
+              >
+                <svg class="text-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                LinkedIn Profile
+              </a>
+              <a
+                href="assets/Abhiram_S_Resume.pdf"
+                download="Abhiram_S_Resume.pdf"
+                class="hero-meta-link"
+              >
+                <svg class="text-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></svg>
+                Download Resume
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Animated Terminal -->
+          <div class="animate-fade-up" style="animation-delay: 120ms">
+            <div class="glass-panel terminal-card">
+              <div class="terminal-topbar">
+                <div class="terminal-dots">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-amber"></span>
+                  <span class="dot dot-green"></span>
+                  <span class="terminal-host">
+                    <svg class="text-emerald" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>
+                    kali@abhiram:~
+                  </span>
+                </div>
+
+                <div class="terminal-modes" role="tablist" aria-label="Terminal view modes">
+                  <button type="button" class="terminal-mode-btn active" data-terminal-mode="profile" role="tab" aria-selected="true">whoami</button>
+                  <button type="button" class="terminal-mode-btn" data-terminal-mode="scanner" role="tab" aria-selected="false">framework</button>
+                </div>
+              </div>
+
+              <div class="terminal-body">
+                <div class="terminal-cmd">
+                  <span style="color:#6b7280;user-select:none">$</span>
+                  <span id="terminal-command-text">cat /etc/abhiram/profile.json</span>
+                </div>
+                <div id="terminal-lines" class="terminal-lines"></div>
+                <div class="terminal-cursor-row">
+                  <span style="color:#6b7280">$</span>
+                  <span class="cursor-block" aria-hidden="true"></span>
+                </div>
+              </div>
+
+              <div class="terminal-footer">
+                <span class="hero-meta-item text-emerald">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+                  Authorized Testing Mindset
+                </span>
+                <span>OWASP &middot; Burp Suite &middot; Kali</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <div class="eyebrow">
+              <span class="eyebrow-dot"></span>
+              <span>About Me</span>
+            </div>
+            <h2 class="section-title">Building a Strong Foundation in Application &amp; Network Security</h2>
+            <p class="section-subtitle">
+              B.E. Cybersecurity graduate focused on understanding attack surfaces, analyzing vulnerabilities, and strengthening web application security.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-left">
+              <!-- Education Card -->
+              <div class="glass-panel card-pad edu-card">
+                <div class="edu-header">
+                  <div class="icon-box">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>
+                  </div>
+                  <div>
+                    <span class="edu-label">Education</span>
+                    <h3 class="edu-school">Anna University</h3>
+                  </div>
+                </div>
+
+                <div class="edu-body">
+                  <div>
+                    <p class="edu-degree">Bachelor of Engineering (B.E.)</p>
+                    <p class="edu-major">Specialization: Cybersecurity</p>
+                  </div>
+
+                  <div class="edu-meta-grid">
+                    <div class="edu-stat">
+                      <div class="edu-stat-label">
+                        <svg class="text-emerald" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg>
+                        <span>Duration</span>
+                      </div>
+                      <p class="edu-stat-val">October 2022 &ndash; May 2026</p>
+                    </div>
+
+                    <div class="edu-stat">
+                      <div class="edu-stat-label">
+                        <svg class="text-emerald" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                        <span>Academic Score</span>
+                      </div>
+                      <p class="edu-stat-val accent">CGPA: 7.92</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Summary Card -->
+              <div class="glass-panel card-pad">
+                <h3 class="overview-heading">Professional Overview</h3>
+                <p class="overview-text">
+                  I'm Abhiram S., a B.E. Cybersecurity graduate with knowledge of networking, Linux, vulnerability assessment, and security monitoring. Familiar with tools such as Kali Linux and Burp Suite, with practical experience in identifying and testing web application vulnerabilities in authorized environments.
+                </p>
+                <p class="overview-subtext">
+                  Eager to apply my skills in ethical hacking and web application security, learn new defensive and offensive security techniques, and contribute meaningfully to a cybersecurity team.
+                </p>
+              </div>
+            </div>
+
+            <!-- Focus Highlights -->
+            <div class="highlights-grid">
+              <article class="glass-panel glass-panel-hover highlight-card">
+                <div>
+                  <div class="icon-box">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+                  </div>
+                  <h3 class="highlight-title">Web Application Security</h3>
+                  <p class="highlight-desc">
+                    Practical experience identifying and testing web application vulnerabilities in authorized environments.
+                  </p>
+                </div>
+                <div class="highlight-foot">
+                  <span>01 // FOCUS</span>
+                  <span class="text-emerald">ACTIVE</span>
+                </div>
+              </article>
+
+              <article class="glass-panel glass-panel-hover highlight-card">
+                <div>
+                  <div class="icon-box">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 11 2 2 4-4"/><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                  </div>
+                  <h3 class="highlight-title">Vulnerability Assessment</h3>
+                  <p class="highlight-desc">
+                    Knowledge of vulnerability assessment, security monitoring, and structured attack analysis.
+                  </p>
+                </div>
+                <div class="highlight-foot">
+                  <span>02 // FOCUS</span>
+                  <span class="text-emerald">ACTIVE</span>
+                </div>
+              </article>
+
+              <article class="glass-panel glass-panel-hover highlight-card">
+                <div>
+                  <div class="icon-box">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>
+                  </div>
+                  <h3 class="highlight-title">Security Tooling</h3>
+                  <p class="highlight-desc">
+                    Hands-on familiarity with Kali Linux and Burp Suite for reconnaissance and security testing.
+                  </p>
+                </div>
+                <div class="highlight-foot">
+                  <span>03 // FOCUS</span>
+                  <span class="text-emerald">ACTIVE</span>
+                </div>
+              </article>
+
+              <article class="glass-panel glass-panel-hover highlight-card">
+                <div>
+                  <div class="icon-box">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>
+                  </div>
+                  <h3 class="highlight-title">Core Foundations</h3>
+                  <p class="highlight-desc">
+                    Grounded in networking fundamentals, Linux systems, and ethical hacking principles.
+                  </p>
+                </div>
+                <div class="highlight-foot">
+                  <span>04 // FOCUS</span>
+                  <span class="text-emerald">ACTIVE</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="section section-alt">
+        <div class="container">
+          <div class="section-heading">
+            <div class="eyebrow">
+              <span class="eyebrow-dot"></span>
+              <span>Capabilities</span>
+            </div>
+            <h2 class="section-title">Technical Skills &amp; Core Competencies</h2>
+            <p class="section-subtitle">
+              Structured domains covering ethical hacking, web application security testing, security tooling, networking fundamentals, and analytical collaboration.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter skill categories">
+            <button type="button" class="filter-tab active" data-skill-filter="all" role="tab" aria-selected="true">All Domains</button>
+            <button type="button" class="filter-tab" data-skill-filter="cybersecurity" role="tab" aria-selected="false">Cybersecurity</button>
+            <button type="button" class="filter-tab" data-skill-filter="tools" role="tab" aria-selected="false">Tools &amp; Technologies</button>
+            <button type="button" class="filter-tab" data-skill-filter="networking" role="tab" aria-selected="false">Networking</button>
+            <button type="button" class="filter-tab" data-skill-filter="soft-skills" role="tab" aria-selected="false">Soft Skills</button>
+          </div>
+
+          <div id="skills-grid" class="skills-grid">
+            <!-- Cybersecurity -->
+            <div class="glass-panel glass-panel-hover skill-card" data-skill-category="cybersecurity">
+              <div class="skill-card-head">
+                <div class="skill-card-title-wrap">
+                  <div class="icon-box">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+                  </div>
+                  <div>
+                    <h3 class="skill-card-title">Cybersecurity</h3>
+                    <p class="skill-card-sub">Offensive &amp; Defensive Concepts</p>
+                  </div>
+                </div>
+                <span class="skill-count-badge">
+                  <span class="pulse-mini"></span>
+                  6 skills
+                </span>
+              </div>
+
+              <div class="skill-items-grid">
+                <div class="skill-item">
+                  <div class="skill-item-left">
+                    <svg class="text-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                    <span class="skill-item-name">Ethical Hacking</span>
+                  </div>
+                  <span class="skill-tag">Core Focus</span>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item-left">
+                    <svg class="text-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                    <span class="skill-item-name">Vulnerability Assessment</span>
+                  </div>
+                  <span class="skill-tag">Analysis</span>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item-left">
+                    <svg class="text-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                    <span class="skill-item-name">Penetration Testing Fundamentals</span>
+                  </div>
+                  <span class="skill-tag">Testing</span>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item-left">
+                    <svg class="text-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                    <span class="skill-item-name">OWASP Top 10</span>
+                  </div>
+                  <span class="skill-tag">Web Security</span>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item-left">
+                    <svg class="text-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                    <span class="skill-item-name">SQL Injection</span>
+                  </div>
+                  <span class="skill-tag">Exploitation &amp; Defense</span>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item-left">
+                    <svg class="text-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                    <span class="skill-item-name">Basic API Testing</span>
+                  </div>
+                  <span class="skill-tag">Endpoints</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tools & Technologies -->
+            <div class="glass-panel glass-panel-hover skill-card" data-skill-category="tools">
+              <div class="skill-card-head">
+                <div class="skill-card-title-wrap">
+                  <div class="icon-box">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>
+                  </div>
+                  <div>
+                    <h3 class="skill-card-title">Tools &amp; Technologies</h3>
+                    <p class="skill-card-sub">Platforms &amp; Security Suites</p>
+                  </div>
+                </div>
+                <span class="skill-count-badge">
+                  <span class="pulse-mini"></span>
+                  3 skills
+                </span>
+              </div>
+
+              <div class="skill-items-grid">
+                <div class="skill-item">
+                  <div class="skill-item-left">
+                    <svg class="text-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                    <span class="skill-item-name">Kali Linux</span>
+                  </div>
+                  <span class="skill-tag">Security OS</span>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item-left">
+                    <svg class="text-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                    <span class="skill-item-name">Burp Suite</span>
+                  </div>
+                  <span class="skill-tag">Web Proxy</span>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item-left">
+                    <svg class="text-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                    <span class="skill-item-name">Linux</span>
+                  </div>
+                  <span class="skill-tag">Environment</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Networking -->
+            <div class="glass-panel glass-panel-hover skill-card" data-skill-category="networking">
+              <div class="skill-card-head">
+                <div class="skill-card-title-wrap">
+                  <div class="icon-box">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg>
+                  </div>
+                  <div>
+                    <h3 class="skill-card-title">Networking</h3>
+                    <p class="skill-card-sub">Infrastructure &amp; Protocols</p>
+                  </div>
+                </div>
+                <span class="skill-count-badge">
+                  <span class="pulse-mini"></span>
+                  1 skill
+                </span>
+              </div>
+
+              <div class="skill-items-grid">
+                <div class="skill-item">
+                  <div class="skill-item-left">
+                    <svg class="text-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                    <span class="skill-item-name">Networking Fundamentals</span>
+                  </div>
+                  <span class="skill-tag">TCP/IP &amp; Architecture</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Soft Skills -->
+            <div class="glass-panel glass-panel-hover skill-card" data-skill-category="soft-skills">
+              <div class="skill-card-head">
+                <div class="skill-card-title-wrap">
+                  <div class="icon-box">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  </div>
+                  <div>
+                    <h3 class="skill-card-title">Soft Skills</h3>
+                    <p class="skill-card-sub">Collaboration &amp; Mindset</p>
+                  </div>
+                </div>
+                <span class="skill-count-badge">
+                  <span class="pulse-mini"></span>
+                  4 skills
+                </span>
+              </div>
+
+              <div class="skill-items-grid">
+                <div class="skill-item">
+                  <div class="skill-item-left">
+                    <svg class="text-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                    <span class="skill-item-name">Communication</span>
+                  </div>
+                  <span class="skill-tag">Reporting</span>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item-left">
+                    <svg class="text-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                    <span class="skill-item-name">Critical Thinking</span>
+                  </div>
+                  <span class="skill-tag">Problem Solving</span>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item-left">
+                    <svg class="text-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                    <span class="skill-item-name">Critical Analysis</span>
+                  </div>
+                  <span class="skill-tag">Evaluation</span>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item-left">
+                    <svg class="text-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                    <span class="skill-item-name">Teamwork</span>
+                  </div>
+                  <span class="skill-tag">Collaboration</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <div class="eyebrow">
+              <span class="eyebrow-dot"></span>
+              <span>Featured Work</span>
+            </div>
+            <h2 class="section-title">Security Engineering &amp; Research Projects</h2>
+            <p class="section-subtitle">
+              Applied web application security tooling focused on automated vulnerability detection, reconnaissance, and structured attack analysis.
+            </p>
+          </div>
+
+          <article class="glass-panel glass-panel-hover project-card">
+            <div class="project-header">
+              <div>
+                <div class="project-category">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+                  <span>Security Testing Framework</span>
+                </div>
+                <h3 class="project-title">
+                  Automated Web Application Penetration Testing &ndash; Attack Analysis and Documentation
+                </h3>
+              </div>
+
+              <div class="tech-badges">
+                <span class="tech-badge">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
+                  Python
+                </span>
+                <span class="tech-badge">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
+                  Flask
+                </span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-tabs" role="tablist" aria-label="Project details views">
+                <button type="button" class="project-tab active" data-project-tab="overview" role="tab" aria-selected="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
+                  <span>Overview &amp; Features</span>
+                </button>
+                <button type="button" class="project-tab" data-project-tab="modules" role="tab" aria-selected="false">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+                  <span>Detection Modules</span>
+                </button>
+                <button type="button" class="project-tab" data-project-tab="terminal" role="tab" aria-selected="false">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>
+                  <span>Workflow Preview</span>
+                </button>
+              </div>
+
+              <!-- Overview Panel -->
+              <div class="project-panel" data-project-panel="overview">
+                <div class="overview-grid">
+                  <div>
+                    <h4 class="sub-label">Project Overview</h4>
+                    <p class="project-summary">
+                      Developed a modular security testing framework for automated reconnaissance, scanning, and vulnerability analysis of web applications.
+                    </p>
+                    <ul class="project-bullets">
+                      <li class="project-bullet">
+                        <svg class="text-emerald" style="flex-shrink:0;margin-top:2px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                        <span>Developed a modular security testing framework for automated reconnaissance, scanning, and vulnerability analysis of web applications.</span>
+                      </li>
+                      <li class="project-bullet">
+                        <svg class="text-emerald" style="flex-shrink:0;margin-top:2px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                        <span>Implemented detection mechanisms for SQL Injection, Blind SQL Injection, Cross-Site Scripting (XSS), authentication flaws, and security misconfigurations.</span>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div class="vuln-box">
+                    <h4 class="vuln-box-title">Key Vulnerabilities Targeted</h4>
+                    <div class="vuln-tags">
+                      <span class="vuln-tag">SQL Injection</span>
+                      <span class="vuln-tag">Blind SQL Injection</span>
+                      <span class="vuln-tag">Cross-Site Scripting (XSS)</span>
+                      <span class="vuln-tag">Authentication Flaws</span>
+                      <span class="vuln-tag">Security Misconfigurations</span>
+                      <span class="vuln-tag">Automated Reconnaissance</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Detection Modules Panel -->
+              <div class="project-panel" data-project-panel="modules" hidden>
+                <div class="modules-grid">
+                  <div class="module-box">
+                    <div class="module-top">
+                      <span>MODULE 01</span>
+                      <span class="pulse-dot-core"></span>
+                    </div>
+                    <h4 class="module-title">Reconnaissance &amp; Scanning</h4>
+                    <p class="module-desc">Automated discovery and target profiling across modular scanning stages.</p>
+                  </div>
+                  <div class="module-box">
+                    <div class="module-top">
+                      <span>MODULE 02</span>
+                      <span class="pulse-dot-core"></span>
+                    </div>
+                    <h4 class="module-title">SQL Injection &amp; Blind SQLi</h4>
+                    <p class="module-desc">Payload-driven detection mechanisms for classic and blind SQL injection vectors.</p>
+                  </div>
+                  <div class="module-box">
+                    <div class="module-top">
+                      <span>MODULE 03</span>
+                      <span class="pulse-dot-core"></span>
+                    </div>
+                    <h4 class="module-title">Cross-Site Scripting (XSS)</h4>
+                    <p class="module-desc">Automated probing for client-side script injection vulnerabilities.</p>
+                  </div>
+                  <div class="module-box">
+                    <div class="module-top">
+                      <span>MODULE 04</span>
+                      <span class="pulse-dot-core"></span>
+                    </div>
+                    <h4 class="module-title">Auth Flaws &amp; Misconfigurations</h4>
+                    <p class="module-desc">Checks for weak authentication flows and common web security misconfigurations.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Workflow Preview Panel -->
+              <div class="project-panel" data-project-panel="terminal" hidden>
+                <div class="workflow-terminal">
+                  <div class="text-emerald" style="margin-bottom:0.5rem">$ python app.py --mode modular-scan</div>
+                  <div class="t-ok">[+] Framework initialized (Python / Flask)</div>
+                  <div class="t-ok">[+] Stage 1: Automated Reconnaissance ...... READY</div>
+                  <div class="t-ok">[+] Stage 2: Vulnerability Analysis ....... ACTIVE</div>
+                  <div class="t-val">&nbsp;&nbsp;&nbsp;&nbsp;├─ SQL Injection &amp; Blind SQLi ......... ENABLED</div>
+                  <div class="t-val">&nbsp;&nbsp;&nbsp;&nbsp;├─ Cross-Site Scripting (XSS) ......... ENABLED</div>
+                  <div class="t-val">&nbsp;&nbsp;&nbsp;&nbsp;├─ Authentication Flaws ............... ENABLED</div>
+                  <div class="t-val">&nbsp;&nbsp;&nbsp;&nbsp;└─ Security Misconfigurations ......... ENABLED</div>
+                  <div class="t-ok">[+] Stage 3: Attack Analysis &amp; Documentation</div>
+                </div>
+              </div>
+
+              <div class="project-footer">
+                <div class="project-stack-note">
+                  Stack: <span style="color:#e5e7eb">Python &middot; Flask</span>
+                </div>
+
+                <button id="github-repo-btn" type="button" class="github-btn">
+                  <svg class="text-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/><circle cx="12" cy="13" r="2"/><path d="M14 13h3"/><path d="M7 13h3"/></svg>
+                  <span>GitHub Repository</span>
+                </button>
+              </div>
+
+              <div id="repo-notice" class="repo-notice" role="status" hidden>
+                <div class="repo-notice-left">
+                  <svg class="text-emerald" style="flex-shrink:0;margin-top:2px" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                  <span>
+                    Repository URL placeholder: replace the button in <code class="font-mono">index.html</code> with your public GitHub repository link once published.
+                  </span>
+                </div>
+                <button id="repo-notice-close" type="button" class="repo-notice-close" aria-label="Dismiss repository notice">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Certifications Section -->
+      <section id="certifications" class="section section-alt">
+        <div class="container">
+          <div class="section-heading">
+            <div class="eyebrow">
+              <span class="eyebrow-dot"></span>
+              <span>Credentials</span>
+            </div>
+            <h2 class="section-title">Certifications &amp; Training</h2>
+            <p class="section-subtitle">
+              Verified coursework and ethical hacking credentials from industry-recognized organizations.
+            </p>
+          </div>
+
+          <div class="certs-grid">
+            <div class="glass-panel glass-panel-hover cert-card">
+              <div class="cert-top">
+                <div class="cert-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg>
+                </div>
+                <div>
+                  <span class="cert-issuer">MongoDB</span>
+                  <h3 class="cert-title">Introduction to MongoDB for Students</h3>
+                </div>
+              </div>
+              <div class="cert-footer">
+                <svg class="text-emerald" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg>
+                <span>November 2024</span>
+              </div>
+            </div>
+
+            <div class="glass-panel glass-panel-hover cert-card">
+              <div class="cert-top">
+                <div class="cert-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+                </div>
+                <div>
+                  <span class="cert-issuer">Cisco</span>
+                  <h3 class="cert-title">Ethical Hacking Badge</h3>
+                </div>
+              </div>
+              <div class="cert-footer">
+                <svg class="text-emerald" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg>
+                <span>January 2024</span>
+              </div>
+            </div>
+
+            <div class="glass-panel glass-panel-hover cert-card">
+              <div class="cert-top">
+                <div class="cert-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                </div>
+                <div>
+                  <span class="cert-issuer">EC-Council</span>
+                  <h3 class="cert-title">Ethical Hacking Essentials</h3>
+                </div>
+              </div>
+              <div class="cert-footer">
+                <svg class="text-emerald" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg>
+                <span>November 2024</span>
+              </div>
+            </div>
+
+            <div class="glass-panel glass-panel-hover cert-card">
+              <div class="cert-top">
+                <div class="cert-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg>
+                </div>
+                <div>
+                  <span class="cert-issuer">Cisco</span>
+                  <h3 class="cert-title">Ethical Hacker</h3>
+                </div>
+              </div>
+              <div class="cert-footer" style="color:#9ca3af">
+                <svg class="text-emerald" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg>
+                <span>Issued by Cisco</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <div class="eyebrow">
+              <span class="eyebrow-dot"></span>
+              <span>Get In Touch</span>
+            </div>
+            <h2 class="section-title">Contact &amp; Direct Links</h2>
+            <p class="section-subtitle">
+              Open to entry-level cybersecurity opportunities, internships, vulnerability assessment collaborations, and security team roles.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-left">
+              <div class="glass-panel card-pad contact-info-list">
+                <div class="contact-row">
+                  <div class="contact-row-main">
+                    <div class="contact-icon-sm">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                    </div>
+                    <div>
+                      <p class="contact-label">Location</p>
+                      <p class="contact-value">Kollam, Kerala, India</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="contact-row">
+                  <div class="contact-row-main">
+                    <div class="contact-icon-sm">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    </div>
+                    <div>
+                      <p class="contact-label">Email</p>
+                      <a href="mailto:abhiram3130@gmail.com" class="contact-value">abhiram3130@gmail.com</a>
+                    </div>
+                  </div>
+                  <button id="copy-email-btn" type="button" class="copy-btn" aria-label="Copy email address">
+                    <svg id="copy-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                    <svg id="copied-icon" class="text-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                </div>
+
+                <div class="contact-row">
+                  <div class="contact-row-main">
+                    <div class="contact-icon-sm">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </div>
+                    <div>
+                      <p class="contact-label">Phone</p>
+                      <a href="tel:+919048808988" class="contact-value">+91 9048808988</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="contact-row">
+                  <div class="contact-row-main">
+                    <div class="contact-icon-sm">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                    </div>
+                    <div>
+                      <p class="contact-label">LinkedIn</p>
+                      <a
+                        href="https://www.linkedin.com/in/abhiram-s-2b5721316"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="contact-value"
+                      >
+                        <span>abhiram-s-2b5721316</span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-action-btns">
+                <a href="mailto:abhiram3130@gmail.com" class="action-btn action-btn-primary">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  <span>Send Email</span>
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/abhiram-s-2b5721316"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="action-btn action-btn-outline"
+                >
+                  <svg class="text-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                  <span>LinkedIn Profile</span>
+                </a>
+                <a
+                  href="assets/Abhiram_S_Resume.pdf"
+                  download="Abhiram_S_Resume.pdf"
+                  class="action-btn action-btn-emerald"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></svg>
+                  <span>Download Resume</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Contact Form -->
+            <form id="contact-form" class="glass-panel contact-form" novalidate>
+              <div class="form-head">
+                <div>
+                  <h3 class="form-title">Send a Message</h3>
+                  <p class="form-sub">Direct inquiry via email draft</p>
+                </div>
+                <span class="pulse-dot-core" style="width:10px;height:10px"></span>
+              </div>
+
+              <div class="form-row-2">
+                <div>
+                  <label for="contact-name" class="field-label">Name</label>
+                  <input id="contact-name" name="name" type="text" required placeholder="Your name" class="field-input" />
+                </div>
+                <div>
+                  <label for="contact-email" class="field-label">Email</label>
+                  <input id="contact-email" name="email" type="email" required placeholder="you@example.com" class="field-input" />
+                </div>
+              </div>
+
+              <div>
+                <label for="contact-subject" class="field-label">Subject</label>
+                <input id="contact-subject" name="subject" type="text" required placeholder="Opportunity / Security Collaboration" class="field-input" />
+              </div>
+
+              <div>
+                <label for="contact-message" class="field-label">Message</label>
+                <textarea id="contact-message" name="message" rows="5" required placeholder="Write your message here..." class="field-textarea"></textarea>
+              </div>
+
+              <div id="form-status" class="form-status" role="alert" hidden></div>
+
+              <div>
+                <button type="submit" class="btn-primary">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg>
+                  <span>Send Message</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <svg class="text-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+          <span>
+            &copy; <span id="footer-year">2026</span>
+            <strong style="color:#e5e7eb">Abhiram S.</strong> &middot; Cybersecurity Portfolio
+          </span>
+        </div>
+
+        <nav aria-label="Footer Navigation" class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer-socials">
+          <a href="mailto:abhiram3130@gmail.com" aria-label="Email Abhiram S." class="footer-icon-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/abhiram-s-2b5721316"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn Profile"
+            class="footer-icon-btn"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" type="button" class="back-to-top" aria-label="Back to top" hidden>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg>
+    </button>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
